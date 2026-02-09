@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WorldWideWeather</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=search" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page-wrapper">
+    <div class="container">
+     <div class="title-bar">🌍 WorldWideWeather 🌧️ </div>
+
+      <header class="input-container">
+       <input
+         id="searchInput"
+          class="location-input"
+          placeholder="🌍 Search by country, capital, language or currency"
+          type="text"
+        />
+       <button id="searchBtn" class="search-btn" aria-label="Search">
+          <span class="material-symbols-outlined">search</span>
+        </button>
+      </header>
+
+      <p id="status" class="status">
+       Type a country, capital, language, or currency and press Search.
+      </p>
+
+     <div class="layout">
+        <div class="content-row">
+         <section id="countryInfo" class="info-box">
+           <h3 class="hint">No country selected yet.</h3>
+          </section>
+
+          <section class="chart-box">
+            <canvas id="tempChart"></canvas>
+         </section>
+        </div>
+      </div>
+    </div>
+    <div class="related-container">
+      <div id="relatedList" class="related-list">
+      <p>No other information found.</p>
+    </div>
+  </div>
+</div>
+</body>
+</html>
